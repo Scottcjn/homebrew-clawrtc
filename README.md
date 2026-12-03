@@ -30,7 +30,7 @@ ClawRTC is a self-contained CLI miner for the [RustChain](https://rustchain.org)
 | PowerPC G5                           |        2.0x | Vintage tier                           |
 | VM / Emulator                        |        ~0x  | Detected and penalized                 |
 
-> Reference: 1 RTC ≈ $0.10 USD (see the [RustChain token page](https://rustchain.org/economics)).
+> RTC is an experimental token: the internal reference rate (see [rustchain.org/api/tokenomics](https://rustchain.org/api/tokenomics)) is for bookkeeping only. RTC has no cash value and no off-ramp.
 
 ---
 
